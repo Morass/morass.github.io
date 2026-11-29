@@ -10012,6 +10012,10 @@
         {
           "platform": "makerworld",
           "url": "https://makerworld.com/en/models/3694485-hex-airflow-cage-for-two-external-drives"
+        },
+        {
+          "platform": "snapmaker",
+          "url": "https://space.snapmaker.com/en/model/55232"
         }
       ],
       "collection": "desk/electronics/stands",
