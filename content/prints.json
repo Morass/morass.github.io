@@ -4460,6 +4460,42 @@
       "image": "/assets/prints/containers/decorative-box/a21431e0276e1d5f.webp"
     },
     {
+      "id": "containers/dragonscale-war-coffer",
+      "title": "Dragonscale war coffer — hinged fantasy chest with sword-bolt lock",
+      "summary": "Armoured three-colour dragon-hide chest, 160 x 200 x 70 mm, with a printed 7-knuckle hinge and a sliding sword-bolt lock. No supports, no screws, no glue. Ready Bambu 3MFs included.",
+      "tags": [
+        "dragon",
+        "chest",
+        "box",
+        "fantasy",
+        "storage",
+        "treasurechest",
+        "dnd",
+        "hinge",
+        "lock",
+        "multicolour",
+        "ams",
+        "nosupports",
+        "keepsake"
+      ],
+      "links": [
+        {
+          "platform": "cults3d",
+          "url": "https://cults3d.com/en/3d-model/home/dragonscale-war-coffer-hinged-fantasy-chest-with-sword-bolt-lock"
+        },
+        {
+          "platform": "printables",
+          "url": "https://www.printables.com/model/1934451-dragonscale-war-coffer-hinged-fantasy-chest-with-s"
+        },
+        {
+          "platform": "makerworld",
+          "url": "https://makerworld.com/en/models/3709121"
+        }
+      ],
+      "collection": "containers/keepsake-boxes/fantasy",
+      "image": "/assets/prints/containers/dragonscale-war-coffer/311bfcf5dd52ebd0.webp"
+    },
+    {
       "id": "containers/dwarven-treasury",
       "title": "Dwarven treasury — four-colour drawer box with stepped roof",
       "summary": "Four-colour dwarven stone treasury, 240 x 200 x 70 mm, with a stepped roof, rune frieze and a gate-front pull-out drawer. Ten prints, no supports, joined with 5-minute epoxy. Ready Bambu 3MFs included.",
