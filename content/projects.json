@@ -111,6 +111,20 @@
       "image": "/greybox-quarry/assets/capsule.png",
       "label": "Platformer · itch.io",
       "summary": "Run and jump up a grey quarry as telegraphed water layers rise behind you. Jewels are worth the detour."
+    },
+    {
+      "title": "THE UNWELCOMING",
+      "path": "/the-unwelcoming/",
+      "image": "/the-unwelcoming/assets/capsule.png",
+      "label": "Strategy · itch.io",
+      "summary": "You are the island. Read what the settlers plan, then drive them away. Turn-based island survival: draft powers between waves and outlast the last season."
+    },
+    {
+      "title": "One Button Mage",
+      "path": "/one-button-mage/",
+      "image": "/one-button-mage/assets/capsule.png",
+      "label": "Rhythm · itch.io",
+      "summary": "One button. One mage. Tap to cast. Find the beat to hit harder. 50 missions across 10 worlds."
     }
   ],
   "mobile": [
