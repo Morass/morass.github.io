@@ -4490,6 +4490,10 @@
         {
           "platform": "makerworld",
           "url": "https://makerworld.com/en/models/3709121"
+        },
+        {
+          "platform": "snapmaker",
+          "url": "https://space.snapmaker.com/en/model/55808"
         }
       ],
       "collection": "containers/keepsake-boxes/fantasy",
@@ -5227,6 +5231,38 @@
         }
       ],
       "image": "/assets/prints/containers/rosenborg-castle-box/292d532896e1c3a6.webp"
+    },
+    {
+      "id": "containers/routemaster-bus-box",
+      "title": "Double-decker bus box — rolling toy bus and magnetic A4 gift case",
+      "summary": "A 250 x 85 x 136 mm rolling red double-decker bus that opens at the waist stripe as a magnetic storage box sized for a rolled A4 sheet (210 x 70 mm). Free-spinning wheels on snap-fit axles, 8 enclosed 3 x 2 mm magnets, no supports, no glue.",
+      "tags": [
+        "bus",
+        "doubledecker",
+        "londonbus",
+        "routemaster",
+        "toy",
+        "vehicle",
+        "box",
+        "giftbox",
+        "storage",
+        "keepsake",
+        "magnetic",
+        "multicolour",
+        "nosupports"
+      ],
+      "links": [
+        {
+          "platform": "cults3d",
+          "url": "https://cults3d.com/en/3d-model/home/double-decker-bus-box-rolling-toy-bus-and-magnetic-a4-gift-case"
+        },
+        {
+          "platform": "printables",
+          "url": "https://www.printables.com/model/1938822-double-decker-bus-box-rolling-toy-bus-and-magnetic"
+        }
+      ],
+      "collection": "containers/keepsake-boxes/fantasy",
+      "image": "/assets/prints/containers/routemaster-bus-box/07388bb3a2650053.webp"
     },
     {
       "id": "containers/rut-box",
