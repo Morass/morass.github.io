@@ -183,6 +183,13 @@
       "image": "/warband-trail/assets/icon.png",
       "label": "Android · Google Play",
       "summary": "March a warband down fantasy trails. Draft companions, beat the warden."
+    },
+    {
+      "title": "Warden's Writ",
+      "path": "/wardens-writ/",
+      "image": "/wardens-writ/assets/icon.png",
+      "label": "Android · Google Play",
+      "summary": "Three Wardens, a village of ward-stones and a raid that shows every strike before it lands. A small tactics game with no dice."
     }
   ],
   "channels": [
