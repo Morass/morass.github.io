@@ -1,6 +1,32 @@
 {
  "albums": [
   {
+   "slug": "the-seven-masters",
+   "artist": "Vrendskarr Echo",
+   "album": "The Seven Masters",
+   "release_date": "2026-12-25",
+   "summary": "Twelve pieces of neoclassical metal for a contest at the fjord gate, where seven masters of organ, bow, drum, choir and lament each face the violin in turn, and an eighth answers last.",
+   "cover": "/assets/music/the-seven-masters.webp",
+   "hyperfollow": "https://distrokid.com/hyperfollow/vrendskarrecho/the-seven-masters",
+   "tracks": [
+    "The Gauntlet at the Fjord Gate",
+    "The Organ-Master of Skeld Hall",
+    "The Bow-Witch of the Ice Stair",
+    "The Drum-Lord's Ordeal",
+    "The Choirmaster Below the Cliffs",
+    "The Ferry-Warden's Shout",
+    "The Canon-Keeper of the Snow Shrine",
+    "The Lament-Master Who Would Not Slow",
+    "The Feast of the Seven",
+    "The Duel of Mirrors",
+    "The Victor's Galliard",
+    "The Eighth at the Fjord Gate"
+   ],
+   "links": {},
+   "embeds": {},
+   "track_embeds": []
+  },
+  {
    "slug": "the-old-grounds-of-corenveld",
    "artist": "Corenveld Music Hall",
    "album": "The Old Grounds of Corenveld",
