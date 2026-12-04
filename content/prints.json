@@ -4956,6 +4956,42 @@
       "image": "/assets/prints/containers/mead-hall-box/58cac983fa61b516.webp"
     },
     {
+      "id": "containers/moroccan-riad-box",
+      "title": "Moroccan riad pavilion box — zellige keepsake box with hidden inner box",
+      "summary": "Three-colour Moroccan pavilion box, 150 x 150 x 100 mm, with a horseshoe-arch arcade, zellige star frieze and fountain roof. Friction-fit inner box in two heights. No supports. Ready Bambu 3MFs included.",
+      "tags": [
+        "moroccan",
+        "riad",
+        "zellige",
+        "alhambra",
+        "box",
+        "keepsakebox",
+        "storage",
+        "islamicpattern",
+        "architecture",
+        "multicolour",
+        "ams",
+        "nosupports",
+        "gift"
+      ],
+      "links": [
+        {
+          "platform": "cults3d",
+          "url": "https://cults3d.com/en/3d-model/home/moroccan-riad-pavilion-box-zellige-keepsake-box-with-hidden-inner-box"
+        },
+        {
+          "platform": "printables",
+          "url": "https://www.printables.com/model/1941590-moroccan-riad-pavilion-box-zellige-keepsake-box-wi"
+        },
+        {
+          "platform": "makerworld",
+          "url": "https://makerworld.com/en/models/3746686"
+        }
+      ],
+      "collection": "containers/keepsake-boxes/geometric",
+      "image": "/assets/prints/containers/moroccan-riad-box/f1c23a61a6b782fa.webp"
+    },
+    {
       "id": "containers/pirate-chest",
       "title": "Pirate treasure chest — print-in-place hinged trinket box, two colour",
       "summary": "A 100 mm barrel-top pirate chest that comes off the bed as one working unit. The piano hinge prints in place, so there is no assembly, no pin to fit and no glue. Two-colour for the AMS: wood planks plus iron straps, banding, corner brackets, lock plate and hasp.",
@@ -5263,6 +5299,10 @@
         {
           "platform": "makerworld",
           "url": "https://makerworld.com/en/models/3733386-rolling-double-decker-bus-box-a4-gift-case"
+        },
+        {
+          "platform": "snapmaker",
+          "url": "https://space.snapmaker.com/en/model/56823"
         }
       ],
       "collection": "containers/keepsake-boxes/fantasy",
