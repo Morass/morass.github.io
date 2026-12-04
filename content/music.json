@@ -130,9 +130,100 @@
     "Fandango Until Dawn",
     "The Last Round of the Harvest"
    ],
-   "links": {},
-   "embeds": {},
-   "track_embeds": []
+   "links": {
+    "spotify": "https://open.spotify.com/album/6XJmqhp094iWm1vLpXwggY",
+    "amazon": "https://www.amazon.com/gp/product/B0HRDGJNPP",
+    "youtube_tracks": [
+     "OLAK5uy_lESQdgQpHpEX92eBzMaashs3Y-0b_tKog",
+     [
+      "wMHuhPPVQn0",
+      "UC0MRfwkQpM",
+      "3z6cMh5kM2g",
+      "Z1dJ7QWP42w",
+      "hf09NRxbOII",
+      "UnySTr4AbVE",
+      "QzHfFWvGHYM",
+      "heI-koma5Pk",
+      "YyTvgEq7rNI",
+      "vKsMI1nB-Tw",
+      "qdvrMe9JT88",
+      "KLGPcZFJcDo",
+      "rLvxTFOgsSs"
+     ]
+    ],
+    "youtube": "https://music.youtube.com/playlist?list=OLAK5uy_lESQdgQpHpEX92eBzMaashs3Y-0b_tKog"
+   },
+   "embeds": {
+    "spotify": "https://open.spotify.com/embed/album/6XJmqhp094iWm1vLpXwggY?theme=0",
+    "youtube": "https://www.youtube-nocookie.com/embed/wMHuhPPVQn0?autoplay=1&list=OLAK5uy_lESQdgQpHpEX92eBzMaashs3Y-0b_tKog"
+   },
+   "track_embeds": [
+    {
+     "title": "The Band on the Cart",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/wMHuhPPVQn0?autoplay=1&list=OLAK5uy_lESQdgQpHpEX92eBzMaashs3Y-0b_tKog"
+    },
+    {
+     "title": "Tarantella of the First Press",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/UC0MRfwkQpM?autoplay=1&list=OLAK5uy_lESQdgQpHpEX92eBzMaashs3Y-0b_tKog"
+    },
+    {
+     "title": "Pizzica of the Terraces",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/3z6cMh5kM2g?autoplay=1&list=OLAK5uy_lESQdgQpHpEX92eBzMaashs3Y-0b_tKog"
+    },
+    {
+     "title": "Jota of the Cellar Door",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/Z1dJ7QWP42w?autoplay=1&list=OLAK5uy_lESQdgQpHpEX92eBzMaashs3Y-0b_tKog"
+    },
+    {
+     "title": "Muiñeira for the Pressmen",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/hf09NRxbOII?autoplay=1&list=OLAK5uy_lESQdgQpHpEX92eBzMaashs3Y-0b_tKog"
+    },
+    {
+     "title": "Corridinho of the Two Accordions",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/UnySTr4AbVE?autoplay=1&list=OLAK5uy_lESQdgQpHpEX92eBzMaashs3Y-0b_tKog"
+    },
+    {
+     "title": "Seven Steps to the Well",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/QzHfFWvGHYM?autoplay=1&list=OLAK5uy_lESQdgQpHpEX92eBzMaashs3Y-0b_tKog"
+    },
+    {
+     "title": "Waltz of the Wet Reeds",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/heI-koma5Pk?autoplay=1&list=OLAK5uy_lESQdgQpHpEX92eBzMaashs3Y-0b_tKog"
+    },
+    {
+     "title": "The Shepherd's Leap",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/YyTvgEq7rNI?autoplay=1&list=OLAK5uy_lESQdgQpHpEX92eBzMaashs3Y-0b_tKog"
+    },
+    {
+     "title": "The Long Chain",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/vKsMI1nB-Tw?autoplay=1&list=OLAK5uy_lESQdgQpHpEX92eBzMaashs3Y-0b_tKog"
+    },
+    {
+     "title": "Under the Vine Arbour",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/qdvrMe9JT88?autoplay=1&list=OLAK5uy_lESQdgQpHpEX92eBzMaashs3Y-0b_tKog"
+    },
+    {
+     "title": "Fandango Until Dawn",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/KLGPcZFJcDo?autoplay=1&list=OLAK5uy_lESQdgQpHpEX92eBzMaashs3Y-0b_tKog"
+    },
+    {
+     "title": "The Last Round of the Harvest",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/rLvxTFOgsSs?autoplay=1&list=OLAK5uy_lESQdgQpHpEX92eBzMaashs3Y-0b_tKog"
+    }
+   ]
   },
   {
    "slug": "the-echo-goes-inland",
