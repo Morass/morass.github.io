@@ -4986,6 +4986,10 @@
         {
           "platform": "makerworld",
           "url": "https://makerworld.com/en/models/3746686"
+        },
+        {
+          "platform": "snapmaker",
+          "url": "https://space.snapmaker.com/en/model/57410"
         }
       ],
       "collection": "containers/keepsake-boxes/geometric",
@@ -5698,6 +5702,42 @@
         }
       ],
       "image": "/assets/prints/containers/tudor-house-box/a258a214711c2dda.webp"
+    },
+    {
+      "id": "containers/twisted-fluted-gift-box",
+      "title": "Twisted fluted gift box — magnetic lid with a bolted bow handle",
+      "summary": "Two-colour gift box, 150 x 150 x 100 mm, with twisted flutes, click-in side ribbons and a two-loop bow bolted through the lid as a handle. 8 hidden magnets. No supports, no glue. Ready Bambu 3MFs with the magnet pauses.",
+      "tags": [
+        "giftbox",
+        "gift",
+        "box",
+        "christmas",
+        "present",
+        "bow",
+        "ribbon",
+        "magnetic",
+        "magnets",
+        "storage",
+        "keepsakebox",
+        "multicolour",
+        "nosupports"
+      ],
+      "links": [
+        {
+          "platform": "cults3d",
+          "url": "https://cults3d.com/en/3d-model/home/twisted-fluted-gift-box-magnetic-lid-with-a-bolted-bow-handle"
+        },
+        {
+          "platform": "printables",
+          "url": "https://www.printables.com/model/1942655-twisted-fluted-gift-box-magnetic-lid-with-a-bolted"
+        },
+        {
+          "platform": "makerworld",
+          "url": "https://makerworld.com/en/models/3751706"
+        }
+      ],
+      "collection": "containers/keepsake-boxes/geometric",
+      "image": "/assets/prints/containers/twisted-fluted-gift-box/8d9fe85b365a865e.webp"
     },
     {
       "id": "containers/winter-icehouse",
