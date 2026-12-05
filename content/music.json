@@ -151,10 +151,12 @@
       "rLvxTFOgsSs"
      ]
     ],
-    "youtube": "https://music.youtube.com/playlist?list=OLAK5uy_lESQdgQpHpEX92eBzMaashs3Y-0b_tKog"
+    "youtube": "https://music.youtube.com/playlist?list=OLAK5uy_lESQdgQpHpEX92eBzMaashs3Y-0b_tKog",
+    "apple": "https://music.apple.com/us/album/harvest-night-at-the-vintners-inn/6833776494"
    },
    "embeds": {
     "spotify": "https://open.spotify.com/embed/album/6XJmqhp094iWm1vLpXwggY?theme=0",
+    "apple": "https://embed.music.apple.com/us/album/harvest-night-at-the-vintners-inn/6833776494",
     "youtube": "https://www.youtube-nocookie.com/embed/wMHuhPPVQn0?autoplay=1&list=OLAK5uy_lESQdgQpHpEX92eBzMaashs3Y-0b_tKog"
    },
    "track_embeds": [
