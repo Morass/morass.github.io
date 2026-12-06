@@ -10065,6 +10065,42 @@
       "image": "/assets/prints/desk/dualsense-moon-stand/7e258ef8b82fe81c.webp"
     },
     {
+      "id": "desk/gothic-purse-hook",
+      "title": "Gothic Cathedral Wallet & Purse Holder — Desk-Edge Clamp",
+      "summary": "Black and gold Gothic cathedral facade that clamps onto a 10-49 mm desk edge and holds a wallet or small purse upright. Two colours, no supports, no glue, no metal. Ready Bambu 3MFs.",
+      "tags": [
+        "gothic",
+        "cathedral",
+        "wallet",
+        "purse",
+        "holder",
+        "bag",
+        "deskclamp",
+        "clamp",
+        "desk",
+        "organizer",
+        "multicolour",
+        "nosupports",
+        "gold"
+      ],
+      "links": [
+        {
+          "platform": "cults3d",
+          "url": "https://cults3d.com/en/3d-model/home/gothic-cathedral-wallet-purse-holder-desk-edge-clamp"
+        },
+        {
+          "platform": "printables",
+          "url": "https://www.printables.com/model/1944833-gothic-cathedral-wallet-purse-holder-desk-edge-cla"
+        },
+        {
+          "platform": "makerworld",
+          "url": "https://makerworld.com/en/models/3762183"
+        }
+      ],
+      "collection": "home/hooks",
+      "image": "/assets/prints/desk/gothic-purse-hook/d7643cfa8741b875.webp"
+    },
+    {
       "id": "desk/gyroscope",
       "title": "Desk Gyroscope — two-axis gimbal flywheel (a toy, not a tool)",
       "summary": "A heavy-rim flywheel spinning in a two-axis gimbal on a pedestal — pull the string and the spin axis holds its direction while you tilt the base. A desk toy and physics demonstrator, nothing more.",
