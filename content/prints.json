@@ -5734,6 +5734,10 @@
         {
           "platform": "makerworld",
           "url": "https://makerworld.com/en/models/3751706"
+        },
+        {
+          "platform": "snapmaker",
+          "url": "https://space.snapmaker.com/en/model/57580"
         }
       ],
       "collection": "containers/keepsake-boxes/geometric",
@@ -9901,10 +9905,6 @@
         {
           "platform": "makerworld",
           "url": "https://makerworld.com/en/models/2878783"
-        },
-        {
-          "platform": "snapmaker",
-          "url": "https://space.snapmaker.com/en/model/36035"
         }
       ],
       "image": "/assets/prints/desk/cup-holder-chain/71730bb7d99c7487.webp"
