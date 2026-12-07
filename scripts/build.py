@@ -125,7 +125,9 @@ def tag_list(tags, lead='Tagged', count=False):
         return ''
     return f'<div class="tag-list"><span>{E(lead)}</span>' + ''.join(tag_chip(t, count) for t in tags) + '</div>'
 
-def sync_authored_page(relative, active):
+WIKI_ROOT = "https://morassgames.com/wiki/"
+
+def sync_authored_page(relative, active, wiki=None):
     target = ROOT / relative
     source = target.read_text()
     start, end = '<!-- shared-header:start -->', '<!-- shared-header:end -->'
@@ -152,11 +154,18 @@ def sync_authored_page(relative, active):
                 title = next(project['title'] for project in P[active] if project['path'].strip('/') == relative.split('/')[0])
                 source = source.replace('<section class="game-hero">', '<h1 class="visually-hidden">' + E(title) + '</h1><section class="game-hero">', 1)
             source = re.sub(r'<footer class="site-footer">.*?</footer>', lambda _: '</main>' + shared_footer, source, count=1, flags=re.S)
+    if active == 'games':
+        start = '<!-- game-wiki:start -->'
+        end = '<!-- game-wiki:end -->'
+        source = re.sub(start + r'.*?' + end + r'\n?', '', source, flags=re.S)
+        if wiki:
+            link = '<div class="shell section-end">' + button('Read the game wiki', WIKI_ROOT + wiki + '/', True) + '</div>'
+            source = source.replace('</main><!-- shared-footer:start -->', start + link + end + '\n</main><!-- shared-footer:start -->', 1)
     target.write_text(source)
 
 for group in ['games', 'mobile']:
     for project in P[group]:
-        sync_authored_page(project['path'].strip('/') + '/index.html', group)
+        sync_authored_page(project['path'].strip('/') + '/index.html', group, project.get('wiki'))
 sync_authored_page('privacy.html', 'mobile')
 
 def arcade_shortcut():
@@ -181,7 +190,7 @@ for key, title, description in [
     ('small-games', 'Small games. Good company.', 'Thoughtful little games you play in your browser. They have their own arcade now: morassgames.com.'),
     ('mobile', 'A little wonder, to go.', 'Games and projects for Android and iOS. Explore what is taking shape.')]:
     body = heading(dict(NAV)[key], title, description) + (arcade_shortcut() if key == 'small-games' else project_cards(key))
-    if key == 'games': body += '<div class="section-end">'+button('Explore Morass on Steam', 'https://store.steampowered.com/search/?developer=Morass', True)+'<p class="small-note">Playing one of them? Come say hello in the <a href="'+E(P['community']['url'])+'" rel="noopener">'+E(P['community']['label'])+'</a>.</p></div>'
+    if key == 'games': body += '<div class="section-end">'+button('Browse game wikis', WIKI_ROOT, True)+button('Explore Morass on Steam', 'https://store.steampowered.com/search/?developer=Morass', True)+'<p class="small-note">Playing one of them? Come say hello in the <a href="'+E(P['community']['url'])+'" rel="noopener">'+E(P['community']['label'])+'</a>.</p></div>'
     page('/'+key+'/', dict(NAV)[key], description, body, key, [(dict(NAV)[key], '/'+key+'/')])
 
 body = heading('YOUTUBE', 'A closer look.', 'Stories and making, from the Morass collection.')

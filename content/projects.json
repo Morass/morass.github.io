@@ -1,8 +1,17 @@
 {
   "games": [
     {
+      "title": "The Art of Wipe",
+      "path": "/the-art-of-wipe/",
+      "wiki": "the-art-of-wipe",
+      "image": "/the-art-of-wipe/assets/capsule.webp",
+      "label": "Action roguelike · itch.io",
+      "summary": "Erase glowing floor paintings, survive the swarms and catch the Last Pixel in a top-down action roguelike."
+    },
+    {
       "title": "Pyrewarden",
       "path": "/pyrewarden/",
+      "wiki": "pyrewarden",
       "image": "/pyrewarden/assets/capsule.png",
       "label": "Tower defense · Steam & itch.io",
       "summary": "Build a defense from twelve schools of magic. Discover spell synergies and hold the line together in co-op."
@@ -10,6 +19,7 @@
     {
       "title": "The Concord Quarter",
       "path": "/concord/",
+      "wiki": "concord-quarter",
       "image": "/concord/assets/capsule.png",
       "label": "City-life sim · Steam & itch.io",
       "summary": "Start as nobody in a medieval city. Trade, bargain and scheme your way into a life of your own."
@@ -17,6 +27,7 @@
     {
       "title": "Wardenmark",
       "path": "/wardenmark/",
+      "wiki": "wardenmark",
       "image": "/wardenmark/assets/capsule.png",
       "label": "Survivors roguelite · Steam & itch.io",
       "summary": "One Warden against the swarm. Draft spells, shape your build and survive an expedition into the Dread."
@@ -24,6 +35,7 @@
     {
       "title": "The Hushed Ledger",
       "path": "/hushed-ledger/",
+      "wiki": "hushed-ledger",
       "image": "/hushed-ledger/assets/capsule.png",
       "label": "Detective RPG · Steam & itch.io",
       "summary": "A river town with something to hide. Question its people, follow the evidence and reach your own conclusion."
@@ -31,6 +43,7 @@
     {
       "title": "Bressnath",
       "path": "/bressnath/",
+      "wiki": "bressnath",
       "image": "/bressnath/assets/capsule.png",
       "label": "Settlement builder · Steam & itch.io",
       "summary": "Refound a holding in the drowned fens. Haul every load home, hold off what crawls out of the Sundered Places and win by laying a causeway."
@@ -38,6 +51,7 @@
     {
       "title": "Krevholt",
       "path": "/krevholt/",
+      "wiki": "krevholt",
       "image": "/krevholt/assets/capsule.png",
       "label": "Roguelite tomb-delve · Steam & itch.io",
       "summary": "Rob the famous Krevorn tombs of the Iron-Fog Coast. Draft your abilities, wear what you loot and go down as far as your build allows."
@@ -45,6 +59,7 @@
     {
       "title": "Morrowvane",
       "path": "/morrowvane/",
+      "wiki": "morrowvane",
       "image": "/morrowvane/assets/capsule.png",
       "label": "Action RPG · Steam & itch.io",
       "summary": "A gothic isometric action RPG you can finish in an evening. Eight classes, 128 spells and no dice in the choosing."
@@ -52,6 +67,7 @@
     {
       "title": "Emberveth",
       "path": "/emberveth/",
+      "wiki": "emberveth",
       "image": "/emberveth/assets/capsule.png",
       "label": "Couch co-op spellcaster · Steam & itch.io",
       "summary": "Aim every spell by hand, jump what you cannot walk around and read fifteen bosses. Friendly fire is always on."
@@ -59,6 +75,7 @@
     {
       "title": "Scripts of Power",
       "path": "/scripts-of-power/",
+      "wiki": "scripts-of-power",
       "image": "/scripts-of-power/assets/capsule.png",
       "label": "Programming puzzle · Steam & itch.io",
       "summary": "Write the script, then watch your fantasy hero carry it out. Four heroes, 200 deterministic rooms."
@@ -66,6 +83,7 @@
     {
       "title": "Pocket Moons",
       "path": "/pocket-moons/",
+      "wiki": "pocket-moons",
       "image": "/pocket-moons/assets/capsule.png",
       "label": "Puzzle · itch.io",
       "summary": "Fling a moon slowly past a planet until it starts to circle. 90 handcrafted orbit puzzles."
@@ -73,6 +91,7 @@
     {
       "title": "One More Take",
       "path": "/one-more-take/",
+      "wiki": "one-more-take",
       "image": "/one-more-take/assets/capsule.png",
       "label": "Puzzle · itch.io",
       "summary": "Edit everyone's script at once to get Maelis to the X. Timed hazards keep their own beat."
@@ -80,6 +99,7 @@
     {
       "title": "Twenty Winters",
       "path": "/twenty-winters/",
+      "wiki": "twenty-winters",
       "image": "/twenty-winters/assets/capsule.png",
       "label": "Village builder · itch.io",
       "summary": "Be the mayor of a Westmarches village for twenty winters: one council each season, every household a name. Free."
@@ -101,6 +121,7 @@
     {
       "title": "Loop Gobbler",
       "path": "/loop-gobbler/",
+      "wiki": "loop-gobbler",
       "image": "/loop-gobbler/assets/capsule.png",
       "label": "Puzzle · itch.io",
       "summary": "Rewind time and team up with your past self: gobble through 194 hand-checked levels in 5 worlds. Free."
