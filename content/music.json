@@ -103,9 +103,94 @@
     "Fog on the Low Road",
     "The Long Night Fire"
    ],
-   "links": {},
-   "embeds": {},
-   "track_embeds": []
+   "links": {
+    "spotify": "https://open.spotify.com/album/4bjmq7xoYCcKExfuAOBbYQ",
+    "amazon": "https://www.amazon.com/gp/product/B0HR9WL4H2",
+    "youtube_tracks": [
+     "OLAK5uy_kmZoNrHXIY2DDxl_m7UpXK2V_-JKjDG9k",
+     [
+      "7aI_FTadNis",
+      "5iBh6FoOX8M",
+      "cy9B-yvQcNY",
+      "p48hEu3RmZc",
+      "TRqsltTShKE",
+      "AhNOTHTt04g",
+      "ODULtSRaJVk",
+      "TEooDvmBNLM",
+      "KBOuSj2kDTo",
+      "e-jxvUoC09I",
+      "6eu39GMaEmc",
+      "OhtBOjIG-r0"
+     ]
+    ],
+    "youtube": "https://music.youtube.com/playlist?list=OLAK5uy_kmZoNrHXIY2DDxl_m7UpXK2V_-JKjDG9k"
+   },
+   "embeds": {
+    "spotify": "https://open.spotify.com/embed/album/4bjmq7xoYCcKExfuAOBbYQ?theme=0",
+    "youtube": "https://www.youtube-nocookie.com/embed/7aI_FTadNis?autoplay=1&list=OLAK5uy_kmZoNrHXIY2DDxl_m7UpXK2V_-JKjDG9k"
+   },
+   "track_embeds": [
+    {
+     "title": "Frost on the Long Road",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/7aI_FTadNis?autoplay=1&list=OLAK5uy_kmZoNrHXIY2DDxl_m7UpXK2V_-JKjDG9k"
+    },
+    {
+     "title": "The Passes Close",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/5iBh6FoOX8M?autoplay=1&list=OLAK5uy_kmZoNrHXIY2DDxl_m7UpXK2V_-JKjDG9k"
+    },
+    {
+     "title": "The Ice Lets Go",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/cy9B-yvQcNY?autoplay=1&list=OLAK5uy_kmZoNrHXIY2DDxl_m7UpXK2V_-JKjDG9k"
+    },
+    {
+     "title": "Rain on the Eaves",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/p48hEu3RmZc?autoplay=1&list=OLAK5uy_kmZoNrHXIY2DDxl_m7UpXK2V_-JKjDG9k"
+    },
+    {
+     "title": "The First Birds",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/TRqsltTShKE?autoplay=1&list=OLAK5uy_kmZoNrHXIY2DDxl_m7UpXK2V_-JKjDG9k"
+    },
+    {
+     "title": "The Longest Day",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/AhNOTHTt04g?autoplay=1&list=OLAK5uy_kmZoNrHXIY2DDxl_m7UpXK2V_-JKjDG9k"
+    },
+    {
+     "title": "Thunder over the Fields",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/ODULtSRaJVk?autoplay=1&list=OLAK5uy_kmZoNrHXIY2DDxl_m7UpXK2V_-JKjDG9k"
+    },
+    {
+     "title": "Crickets in the Stubble",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/TEooDvmBNLM?autoplay=1&list=OLAK5uy_kmZoNrHXIY2DDxl_m7UpXK2V_-JKjDG9k"
+    },
+    {
+     "title": "The Last Sheaf",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/KBOuSj2kDTo?autoplay=1&list=OLAK5uy_kmZoNrHXIY2DDxl_m7UpXK2V_-JKjDG9k"
+    },
+    {
+     "title": "The Geese Go South",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/e-jxvUoC09I?autoplay=1&list=OLAK5uy_kmZoNrHXIY2DDxl_m7UpXK2V_-JKjDG9k"
+    },
+    {
+     "title": "Fog on the Low Road",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/6eu39GMaEmc?autoplay=1&list=OLAK5uy_kmZoNrHXIY2DDxl_m7UpXK2V_-JKjDG9k"
+    },
+    {
+     "title": "The Long Night Fire",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/OhtBOjIG-r0?autoplay=1&list=OLAK5uy_kmZoNrHXIY2DDxl_m7UpXK2V_-JKjDG9k"
+    }
+   ]
   },
   {
    "slug": "harvest-night-at-the-vintners-inn",
