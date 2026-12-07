@@ -4996,6 +4996,42 @@
       "image": "/assets/prints/containers/moroccan-riad-box/f1c23a61a6b782fa.webp"
     },
     {
+      "id": "containers/parthenon-temple-box",
+      "title": "Greek Parthenon Temple Box — Magnetic Lid, 3 Colours",
+      "summary": "Parthenon temple keepsake box, 230 x 130 x 70 mm. The tiled roof is a magnetic lid. Ivory, red and gold, no supports, no glue. Ready 3MF plates with magnet pauses.",
+      "tags": [
+        "parthenon",
+        "greek",
+        "temple",
+        "ancient",
+        "greece",
+        "athens",
+        "architecture",
+        "box",
+        "keepsake",
+        "magnetic",
+        "multicolour",
+        "nosupports",
+        "storage"
+      ],
+      "links": [
+        {
+          "platform": "cults3d",
+          "url": "https://cults3d.com/en/3d-model/home/greek-parthenon-temple-box-magnetic-lid-3-colours"
+        },
+        {
+          "platform": "printables",
+          "url": "https://www.printables.com/model/1945851-greek-parthenon-temple-box-magnetic-lid-3-colours"
+        },
+        {
+          "platform": "makerworld",
+          "url": "https://makerworld.com/en/models/3767054"
+        }
+      ],
+      "collection": "containers/keepsake-boxes/fantasy",
+      "image": "/assets/prints/containers/parthenon-temple-box/bf93a5474c89e7bb.webp"
+    },
+    {
       "id": "containers/pirate-chest",
       "title": "Pirate treasure chest — print-in-place hinged trinket box, two colour",
       "summary": "A 100 mm barrel-top pirate chest that comes off the bed as one working unit. The piano hinge prints in place, so there is no assembly, no pin to fit and no glue. Two-colour for the AMS: wood planks plus iron straps, banding, corner brackets, lock plate and hasp.",
@@ -9905,6 +9941,10 @@
         {
           "platform": "makerworld",
           "url": "https://makerworld.com/en/models/2878783"
+        },
+        {
+          "platform": "snapmaker",
+          "url": "https://space.snapmaker.com/en/model/57748"
         }
       ],
       "image": "/assets/prints/desk/cup-holder-chain/71730bb7d99c7487.webp"
@@ -10095,6 +10135,10 @@
         {
           "platform": "makerworld",
           "url": "https://makerworld.com/en/models/3762183"
+        },
+        {
+          "platform": "snapmaker",
+          "url": "https://space.snapmaker.com/en/model/57854"
         }
       ],
       "collection": "home/hooks",
