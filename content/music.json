@@ -123,10 +123,12 @@
       "OhtBOjIG-r0"
      ]
     ],
-    "youtube": "https://music.youtube.com/playlist?list=OLAK5uy_kmZoNrHXIY2DDxl_m7UpXK2V_-JKjDG9k"
+    "youtube": "https://music.youtube.com/playlist?list=OLAK5uy_kmZoNrHXIY2DDxl_m7UpXK2V_-JKjDG9k",
+    "apple": "https://music.apple.com/us/album/a-year-in-orenvalt/6833506467"
    },
    "embeds": {
     "spotify": "https://open.spotify.com/embed/album/4bjmq7xoYCcKExfuAOBbYQ?theme=0",
+    "apple": "https://embed.music.apple.com/us/album/a-year-in-orenvalt/6833506467",
     "youtube": "https://www.youtube-nocookie.com/embed/7aI_FTadNis?autoplay=1&list=OLAK5uy_kmZoNrHXIY2DDxl_m7UpXK2V_-JKjDG9k"
    },
    "track_embeds": [
