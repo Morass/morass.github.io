@@ -234,6 +234,13 @@
       "summary": "Printed objects, tabletop games and the stories behind them.",
       "label": "Prints & making",
       "icon": "/assets/ui/channel-morass-prints.svg"
+    },
+    {
+      "title": "Margin Notes Atlas",
+      "url": "https://www.youtube.com/@marginnotesatlas",
+      "summary": "Small facts, big stories – from every corner of the map. Narrated explainers, every fact checked against two sources.",
+      "label": "Facts & stories",
+      "icon": "/assets/ui/channel-margin-notes-atlas.svg"
     }
   ],
   "profiles": [
