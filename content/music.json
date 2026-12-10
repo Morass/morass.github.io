@@ -1,6 +1,32 @@
 {
  "albums": [
   {
+   "slug": "caravan-night-at-the-sixth-station",
+   "artist": "Taverns of Vorendia",
+   "album": "Caravan Night at the Sixth Station",
+   "release_date": "2027-01-01",
+   "summary": "Twelve fast dances for one night at a caravanserai on a desert salt road, from the caravan coming in at dusk to the drovers saddling before first light, in Middle-Eastern, Anatolian, Persian and North-African styles for oud, qanun, saz, santur, ney and darbuka.",
+   "cover": "/assets/music/caravan-night-at-the-sixth-station.webp",
+   "hyperfollow": "https://distrokid.com/hyperfollow/tavernsofvorendia/caravan-night-at-the-sixth-station",
+   "tracks": [
+    "Lanterns at the Sixth Station",
+    "The Salt-Weigher's Cane",
+    "Reng of the Blue-Tile Court",
+    "The Limping Peddler",
+    "Stamp the Dust Out",
+    "What the Dancer Owes",
+    "Longa of the Brass Weigher",
+    "Scramble up the Alkali Ridge",
+    "Seven Strings for a Camel Debt",
+    "Claps for the Copper Kettle",
+    "The Dealer's Daughter Dances",
+    "Saddling Before First Light"
+   ],
+   "links": {},
+   "embeds": {},
+   "track_embeds": []
+  },
+  {
    "slug": "the-seven-masters",
    "artist": "Vrendskarr Echo",
    "album": "The Seven Masters",
