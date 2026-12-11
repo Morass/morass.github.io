@@ -103,9 +103,101 @@
     "The Second Line Is Cut",
     "The Hollow Answered"
    ],
-   "links": {},
-   "embeds": {},
-   "track_embeds": []
+   "links": {
+    "spotify": "https://open.spotify.com/album/1mfQfSfeXLzQD2J6u0MjVw",
+    "apple": "https://music.apple.com/us/album/the-hollow-answered/6837340688",
+    "youtube_tracks": [
+     "OLAK5uy_kmxNh2IwvXmx6uyywW8J6PGqjx_Xho3vw",
+     [
+      "sDxnCZQsn5c",
+      "q-evB7wtbdU",
+      "TxrVfu0CLYQ",
+      "hWW1JRzO-gY",
+      "h7JYNtGWDEc",
+      "HxiCmcrDDSY",
+      "KqV6GnQYwY8",
+      "TSYi841lZr8",
+      "-C0xQuYCxvQ",
+      "w2OOdsIliw0",
+      "4DnudJ2iCaI",
+      "OorHjcANFKY",
+      "_QMIjAca9X8"
+     ]
+    ],
+    "youtube": "https://music.youtube.com/playlist?list=OLAK5uy_kmxNh2IwvXmx6uyywW8J6PGqjx_Xho3vw"
+   },
+   "embeds": {
+    "spotify": "https://open.spotify.com/embed/album/1mfQfSfeXLzQD2J6u0MjVw?theme=0",
+    "apple": "https://embed.music.apple.com/us/album/the-hollow-answered/6837340688",
+    "youtube": "https://www.youtube-nocookie.com/embed/sDxnCZQsn5c?autoplay=1&list=OLAK5uy_kmxNh2IwvXmx6uyywW8J6PGqjx_Xho3vw"
+   },
+   "track_embeds": [
+    {
+     "title": "Thunder on the Crown-Reaches",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/sDxnCZQsn5c?autoplay=1&list=OLAK5uy_kmxNh2IwvXmx6uyywW8J6PGqjx_Xho3vw"
+    },
+    {
+     "title": "Downhill, in Weather",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/q-evB7wtbdU?autoplay=1&list=OLAK5uy_kmxNh2IwvXmx6uyywW8J6PGqjx_Xho3vw"
+    },
+    {
+     "title": "The Stair-Road",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/TxrVfu0CLYQ?autoplay=1&list=OLAK5uy_kmxNh2IwvXmx6uyywW8J6PGqjx_Xho3vw"
+    },
+    {
+     "title": "Hammers of the Anvil-Tier",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/hWW1JRzO-gY?autoplay=1&list=OLAK5uy_kmxNh2IwvXmx6uyywW8J6PGqjx_Xho3vw"
+    },
+    {
+     "title": "The Grudge-Slate",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/h7JYNtGWDEc?autoplay=1&list=OLAK5uy_kmxNh2IwvXmx6uyywW8J6PGqjx_Xho3vw"
+    },
+    {
+     "title": "Deeper Rather than Wider",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/HxiCmcrDDSY?autoplay=1&list=OLAK5uy_kmxNh2IwvXmx6uyywW8J6PGqjx_Xho3vw"
+    },
+    {
+     "title": "The Wedge-Singers",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/KqV6GnQYwY8?autoplay=1&list=OLAK5uy_kmxNh2IwvXmx6uyywW8J6PGqjx_Xho3vw"
+    },
+    {
+     "title": "Shield-Wall at the Surface Gate",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/TSYi841lZr8?autoplay=1&list=OLAK5uy_kmxNh2IwvXmx6uyywW8J6PGqjx_Xho3vw"
+    },
+    {
+     "title": "The Bound-Oath",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/-C0xQuYCxvQ?autoplay=1&list=OLAK5uy_kmxNh2IwvXmx6uyywW8J6PGqjx_Xho3vw"
+    },
+    {
+     "title": "Avalanche at the East Notch",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/w2OOdsIliw0?autoplay=1&list=OLAK5uy_kmxNh2IwvXmx6uyywW8J6PGqjx_Xho3vw"
+    },
+    {
+     "title": "Lanterns in the Middle Halls",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/4DnudJ2iCaI?autoplay=1&list=OLAK5uy_kmxNh2IwvXmx6uyywW8J6PGqjx_Xho3vw"
+    },
+    {
+     "title": "The Second Line Is Cut",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/OorHjcANFKY?autoplay=1&list=OLAK5uy_kmxNh2IwvXmx6uyywW8J6PGqjx_Xho3vw"
+    },
+    {
+     "title": "The Hollow Answered",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/_QMIjAca9X8?autoplay=1&list=OLAK5uy_kmxNh2IwvXmx6uyywW8J6PGqjx_Xho3vw"
+    }
+   ]
   },
   {
    "slug": "a-year-in-orenvalt",
