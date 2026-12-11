@@ -5026,6 +5026,10 @@
         {
           "platform": "makerworld",
           "url": "https://makerworld.com/en/models/3767054"
+        },
+        {
+          "platform": "snapmaker",
+          "url": "https://space.snapmaker.com/en/model/58170"
         }
       ],
       "collection": "containers/keepsake-boxes/fantasy",
@@ -5977,6 +5981,38 @@
         }
       ],
       "image": "/assets/prints/decorations/anvil-earring/72203e65035a6b76.webp"
+    },
+    {
+      "id": "decorations/arcane-frost-ornaments",
+      "title": "Arcane Frost Christmas Ornaments — Dragon, Lantern, Bell, Snowflake, Crown",
+      "summary": "Five fantasy Christmas tree ornaments in four colours: a coiled dragon bauble, an ice-crystal lantern, a chime bell with a swinging clapper, a snowflake compass and a frost-crown halo, plus five tree hooks. Ready Bambu AMS 3MFs.",
+      "tags": [
+        "christmas",
+        "ornament",
+        "christmasornament",
+        "xmas",
+        "christmastree",
+        "dragon",
+        "lantern",
+        "bell",
+        "snowflake",
+        "crown",
+        "fantasy",
+        "multicolor",
+        "ams"
+      ],
+      "links": [
+        {
+          "platform": "cults3d",
+          "url": "https://cults3d.com/en/3d-model/home/arcane-frost-christmas-ornaments-dragon-lantern-bell-snowflake-crown"
+        },
+        {
+          "platform": "printables",
+          "url": "https://www.printables.com/model/1952062-arcane-frost-christmas-ornaments-dragon-lantern-be"
+        }
+      ],
+      "collection": "decorations/seasonal",
+      "image": "/assets/prints/decorations/arcane-frost-ornaments/489c0f7d722ce4aa.webp"
     },
     {
       "id": "decorations/articulated-worm-earring",
@@ -9607,6 +9643,14 @@
         {
           "platform": "printables",
           "url": "https://www.printables.com/model/1951982-roman-aqueduct-low-keyboard-stand-30-mm-under-desk"
+        },
+        {
+          "platform": "makerworld",
+          "url": "https://makerworld.com/en/models/3794398-roman-aqueduct-low-keyboard-stand"
+        },
+        {
+          "platform": "snapmaker",
+          "url": "https://space.snapmaker.com/en/model/59831"
         }
       ],
       "collection": "desk/electronics/stands",
