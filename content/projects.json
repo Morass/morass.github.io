@@ -211,6 +211,13 @@
       "image": "/wardens-writ/assets/icon.png",
       "label": "Android · Google Play",
       "summary": "Three Wardens, a village of ward-stones and a raid that shows every strike before it lands. A small tactics game with no dice."
+    },
+    {
+      "title": "Pocket Moons",
+      "path": "/pocket-moons/",
+      "image": "/pocket-moons/assets/capsule.png",
+      "label": "Android · Google Play",
+      "summary": "Fling a moon slowly past a planet until it starts to circle. 90 handcrafted orbit puzzles."
     }
   ],
   "channels": [
