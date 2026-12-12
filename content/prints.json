@@ -5190,6 +5190,38 @@
       "image": "/assets/prints/containers/rasp-organizer/8248fe911f67821e.webp"
     },
     {
+      "id": "containers/retro-voltmeter-box",
+      "title": "Retro 1950s Voltmeter Storage Box — Working Rotary Lock, No Glue",
+      "summary": "A storage box styled as a 1950s benchtop voltmeter, 210 x 110 x 60 mm inside. The knurled range knob really locks the lid. Printed hinge pin, no glue, no magnets, no screws, no supports. One- or three-colour lid. Ready Bambu 3MFs.",
+      "tags": [
+        "storagebox",
+        "box",
+        "retro",
+        "vintage",
+        "voltmeter",
+        "1950s",
+        "toolbox",
+        "hingedbox",
+        "lockbox",
+        "electronics",
+        "workshop",
+        "multicolour",
+        "noglue"
+      ],
+      "links": [
+        {
+          "platform": "cults3d",
+          "url": "https://cults3d.com/en/3d-model/home/retro-1950s-voltmeter-storage-box-working-rotary-lock-no-glue"
+        },
+        {
+          "platform": "printables",
+          "url": "https://www.printables.com/model/1954368-retro-1950s-voltmeter-storage-box-working-rotary-l"
+        }
+      ],
+      "collection": "containers/organizers/tools-parts",
+      "image": "/assets/prints/containers/retro-voltmeter-box/db65da67d78af7a7.webp"
+    },
+    {
       "id": "containers/rhombic-dodeca-box",
       "title": "Rhombic Dodecahedron Box — one part printed twice, magnets sealed inside",
       "summary": "A 64 mm rhombic dodecahedron that opens at its equator. ONE STL, printed twice — the halves are congruent, not mirrored. Eight Ø4×2 magnets are enclosed mid-print: no glue, nothing visible, nothing to fall out. Stacks like cannonballs.",
@@ -6013,6 +6045,10 @@
         {
           "platform": "makerworld",
           "url": "https://makerworld.com/en/models/3794654"
+        },
+        {
+          "platform": "snapmaker",
+          "url": "https://space.snapmaker.com/en/model/60002"
         }
       ],
       "collection": "decorations/seasonal",
