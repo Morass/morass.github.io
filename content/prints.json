@@ -4490,6 +4490,10 @@
         {
           "platform": "makerworld",
           "url": "https://makerworld.com/en/models/3821095"
+        },
+        {
+          "platform": "snapmaker",
+          "url": "https://space.snapmaker.com/en/model/60649"
         }
       ],
       "collection": "containers/keepsake-boxes/fantasy",
@@ -9452,6 +9456,42 @@
         }
       ],
       "image": "/assets/prints/decorations/winged-sandal-earring/a9b3dc67ea82be5c.webp"
+    },
+    {
+      "id": "decorations/winter-dog-stockings",
+      "title": "Winter Dog Stocking Ornaments — Pug, Dachshund & Pomeranian, 4-Colour, No Supports",
+      "summary": "Three Christmas tree ornaments: a pug, a dachshund and a Pomeranian peeking out of knitted stockings, with printed S-hooks. Four colours, all on one plate, flat backs, no supports, no glue. Ready Bambu 3MFs with colours set.",
+      "tags": [
+        "christmas",
+        "ornament",
+        "christmasornament",
+        "dog",
+        "pug",
+        "dachshund",
+        "pomeranian",
+        "stocking",
+        "xmas",
+        "tree",
+        "holiday",
+        "multicolour",
+        "nosupports"
+      ],
+      "links": [
+        {
+          "platform": "cults3d",
+          "url": "https://cults3d.com/en/3d-model/home/winter-dog-stocking-ornaments-pug-dachshund-pomeranian-4-colour-no-suppor"
+        },
+        {
+          "platform": "printables",
+          "url": "https://www.printables.com/model/1960685-winter-dog-stocking-ornaments-pug-dachshund-pomera"
+        },
+        {
+          "platform": "makerworld",
+          "url": "https://makerworld.com/en/models/3831941"
+        }
+      ],
+      "collection": "decorations/seasonal",
+      "image": "/assets/prints/decorations/winter-dog-stockings/7c707c4e4552818f.webp"
     },
     {
       "id": "decorations/wiz-magnet",
