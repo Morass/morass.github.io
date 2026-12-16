@@ -1,6 +1,32 @@
 {
  "albums": [
   {
+   "slug": "the-last-lighthouse",
+   "artist": "Orenvalt Archive",
+   "album": "The Last Lighthouse",
+   "release_date": "2027-01-08",
+   "summary": "The last keepers of the Halvnast light through one winter of storms, from the tender's crossing to the beacon's final night.",
+   "cover": "/assets/music/the-last-lighthouse.webp",
+   "hyperfollow": "https://distrokid.com/hyperfollow/orenvaltarchive/the-last-lighthouse",
+   "tracks": [
+    "The Tender to the Shingle Cove",
+    "Fourteen Rings",
+    "First Lamp",
+    "The Chain Sings",
+    "Hail on the Lamp-Glass",
+    "The Naming Wall",
+    "Grevnfast Is Dark",
+    "No Mark on the Hull",
+    "Breakers off the Blade",
+    "Line Across the Surf",
+    "The Last Gale",
+    "The Tender Returns"
+   ],
+   "links": {},
+   "embeds": {},
+   "track_embeds": []
+  },
+  {
    "slug": "caravan-night-at-the-sixth-station",
    "artist": "Taverns of Vorendia",
    "album": "Caravan Night at the Sixth Station",
