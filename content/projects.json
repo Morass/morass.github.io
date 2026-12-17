@@ -146,6 +146,13 @@
       "image": "/one-button-mage/assets/capsule.png",
       "label": "Rhythm · itch.io",
       "summary": "One button. One mage. Tap to cast. Find the beat to hit harder. 50 missions across 10 worlds."
+    },
+    {
+      "title": "The Chronicle of the Dark Reign",
+      "path": "/chronicle-of-the-dark-reign/",
+      "image": "/chronicle-of-the-dark-reign/assets/capsule.png",
+      "label": "Strategy · itch.io",
+      "summary": "You are the dark mage. Heroes are coming. Cast the weather, hold the tower, and enjoy the forecast."
     }
   ],
   "mobile": [
