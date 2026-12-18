@@ -182,6 +182,15 @@ def itch_items(pages, projects, released):
     return items
 
 
+def itch_is_asset_pack(url):
+    """The profile grid lists asset packs beside games; only the product page tells them apart."""
+    _, body = fetch(url)
+    category = re.search(r'<td>Category</td><td><a\b[^>]*>([^<]+)</a>', body)
+    if not category:
+        raise ValueError(f'itch page has no category: {url}')
+    return category.group(1) == 'Assets'
+
+
 def distribution_data(distribution):
     data = json.loads(Path(distribution).read_text())
     try:
@@ -414,7 +423,10 @@ def scan():
     itch = run('itch', itch_released)
     items += steam_items(pages, projects, released) if released is not None else []
     items += mobile_items(pages, projects, live) if live is not None else []
-    items += itch_items(pages, projects, itch) if itch is not None else []
+    for item in itch_items(pages, projects, itch) if itch is not None else []:
+        # Asset packs never become game cards; an unreadable page is an error, not a new game.
+        if item['action'] != 'create' or run('itch', lambda: itch_is_asset_pack(item['store'])) is False:
+            items.append(item)
     confirmations = run('withdrawal-check', lambda: removal_confirmations(pages, projects, released, live, observed, DISTRIBUTION, errors))
     for item in stale_items(pages, projects, released, live, confirmations):
         item['store_refs'] = store_refs(item['page']) if item['page'] else []

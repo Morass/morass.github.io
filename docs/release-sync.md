@@ -73,7 +73,8 @@ successes. A source failure never establishes withdrawal. Mobile input must be g
 within 36 hours and each accepted cell must have a fresh successful check.
 
 Sources: public Steam developer search and product details; the public itch.io profile
-(`morassgames.itch.io`, which lists only published games); the Hub distribution snapshot;
+(`morassgames.itch.io`, published items only; a product whose page says category
+`Assets` is an asset pack and never becomes a game card); the Hub distribution snapshot;
 store links in known extension repos; released albums and the artist registry. Discovery
 is intentionally scoped. Missing inventory rows cannot prove that a product is unreleased.
 A Steam removal needs positive `coming_soon` product metadata and public-page corroboration.

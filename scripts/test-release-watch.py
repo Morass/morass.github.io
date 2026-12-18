@@ -85,6 +85,17 @@ try:
     raise AssertionError('an itch page with no games must be an error, not an empty catalogue')
 except ValueError:
     pass
+
+# itch: the category on the product page separates asset packs from games.
+for category, expected in (('Assets', True), ('Games', False)):
+    rw.fetch = lambda url, c=category: (200, f'<tr><td>Category</td><td><a href="https://itch.io/x">{c}</a></td></tr>')
+    assert rw.itch_is_asset_pack('https://morassgames.itch.io/x') is expected
+rw.fetch = lambda url: (200, '<html></html>')
+try:
+    rw.itch_is_asset_pack('https://morassgames.itch.io/x')
+    raise AssertionError('a page without a category must be an error')
+except ValueError:
+    pass
 rw.fetch = real_fetch
 
 item = [{'kind': 'steam', 'action': 'create', 'title': 'Morrowvane'}]
