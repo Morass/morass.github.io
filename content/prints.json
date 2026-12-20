@@ -3961,6 +3961,42 @@
       "image": "/assets/prints/containers/alexandria-library-box/0643ce16244404b5.webp"
     },
     {
+      "id": "containers/ammonite-fossil-box",
+      "title": "Fossil Ammonite Box — Limestone Keepsake Box with 2-Colour Relief Lid, No Supports",
+      "summary": "A large keepsake box that looks like a limestone slab with a ribbed ammonite and fern fossils raised on the lid in a second colour. 240 x 190 x 50 mm outside, 1.4 litres inside. Drop-on lid, no supports, no glue. Ready Bambu 3MFs with colours set.",
+      "tags": [
+        "fossil",
+        "ammonite",
+        "fern",
+        "keepsakebox",
+        "box",
+        "storagebox",
+        "limestone",
+        "geology",
+        "nature",
+        "prehistoric",
+        "multicolour",
+        "nosupports",
+        "noglue"
+      ],
+      "links": [
+        {
+          "platform": "cults3d",
+          "url": "https://cults3d.com/en/3d-model/home/fossil-ammonite-box-limestone-keepsake-box-with-2-colour-relief-lid-no-suppor"
+        },
+        {
+          "platform": "printables",
+          "url": "https://www.printables.com/model/1968244-fossil-ammonite-box-limestone-keepsake-box-with-2"
+        },
+        {
+          "platform": "makerworld",
+          "url": "https://makerworld.com/en/models/3868532"
+        }
+      ],
+      "collection": "containers/keepsake-boxes/nature",
+      "image": "/assets/prints/containers/ammonite-fossil-box/bcec2c2a757eb880.webp"
+    },
+    {
       "id": "containers/astronomer-instrument-case",
       "title": "Astronomer's Star-Chart Keepsake Case (Two-Colour, Lift-Off Lid)",
       "summary": "A twelve-lobed round keepsake case with a star-chart lid: sun, orbital rings, planets and stars in a second colour. The lid rests on the body and does not lock.",
@@ -9488,6 +9524,10 @@
         {
           "platform": "makerworld",
           "url": "https://makerworld.com/en/models/3831941"
+        },
+        {
+          "platform": "snapmaker",
+          "url": "https://space.snapmaker.com/en/model/61223"
         }
       ],
       "collection": "decorations/seasonal",
