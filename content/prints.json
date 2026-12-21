@@ -3991,6 +3991,10 @@
         {
           "platform": "makerworld",
           "url": "https://makerworld.com/en/models/3868532"
+        },
+        {
+          "platform": "snapmaker",
+          "url": "https://space.snapmaker.com/en/model/62501"
         }
       ],
       "collection": "containers/keepsake-boxes/nature",
@@ -7541,6 +7545,38 @@
         }
       ],
       "image": "/assets/prints/decorations/kakapo-earring/225b5a813ed58d0d.webp"
+    },
+    {
+      "id": "decorations/kaleidoscope-wheel",
+      "title": "Stained-Glass Kaleidoscope Wheel — Spinning Ornament & Coaster, 4-Colour, Print-in-Place",
+      "summary": "A rose-window Christmas ornament with two stained-glass rings that spin independently inside a lacework frame. Prints in one piece, already assembled, in four colours. Lay it flat and it doubles as a coaster. No supports, no brim, no glue. Ready Bambu 3MFs with colours set.",
+      "tags": [
+        "christmas",
+        "ornament",
+        "christmasornament",
+        "stainedglass",
+        "rosewindow",
+        "kaleidoscope",
+        "spinner",
+        "printinplace",
+        "coaster",
+        "xmas",
+        "tree",
+        "multicolour",
+        "nosupports"
+      ],
+      "links": [
+        {
+          "platform": "cults3d",
+          "url": "https://cults3d.com/en/3d-model/home/stained-glass-kaleidoscope-wheel-spinning-ornament-coaster-4-colour-print"
+        },
+        {
+          "platform": "printables",
+          "url": "https://www.printables.com/model/1969287-stained-glass-kaleidoscope-wheel-spinning-ornament"
+        }
+      ],
+      "collection": "decorations/seasonal",
+      "image": "/assets/prints/decorations/kaleidoscope-wheel/b604a045e8984958.webp"
     },
     {
       "id": "decorations/kangaroo-organizer",
