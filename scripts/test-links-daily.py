@@ -129,6 +129,16 @@ if args[1]=='check':
         with self.assertRaisesRegex(RuntimeError,'released externally'):resumed.prepare()
         self.assertTrue(resumed.path.exists())
 
+    def test_setup_cut_short_with_old_release_note_starts_again(self):
+        links.git(self.repo,'worktree','remove','--force',self.candidate.path)
+        self.candidate.journal.data['candidates']['music']['phase']='creating'
+        self.candidate.journal.save()
+        reviews=self.root/'reviews.json'
+        reviews.write_text(json.dumps({str(self.repo.resolve())+'|'+self.candidate.ref:{'state':'superseded','tip':'0'*40}}))
+        resumed=self.make_candidate();resumed.review_file=reviews;resumed.prepare()
+        self.assertEqual(resumed.journal.data['candidates']['music']['phase'],'ready')
+        self.assertTrue(resumed.path.exists())
+
     def test_interrupted_verified_cleanup_finishes_before_new_work(self):
         self.change();self.candidate.publish()
         original_git=links.git

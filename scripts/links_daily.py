@@ -95,16 +95,24 @@ class Candidate:
         self.remote = git(self.repo, 'symbolic-ref', 'refs/remotes/origin/HEAD')
         self.default = self.remote.removeprefix('refs/remotes/origin/')
         existing = self.journal.data['candidates'].get(self.kind)
-        if existing and existing.get('phase') == 'creating' and not self.path.exists() and not git(self.repo, 'for-each-ref', '--format=%(refname)', self.ref):
-            del self.journal.data['candidates'][self.kind]
-            self.journal.save()
-            existing = None
+        if existing and existing.get('phase') == 'creating' and not self.path.exists():
+            # No worktree and nothing committed past its base: setup was cut short, so start again.
+            tip = git(self.repo, 'for-each-ref', '--format=%(objectname)', self.ref)
+            if not tip or tip == existing.get('base'):
+                git(self.repo, 'worktree', 'prune')
+                if tip:
+                    git(self.repo, 'branch', '-D', self.branch)
+                del self.journal.data['candidates'][self.kind]
+                self.journal.save()
+                existing = None
         if existing and (existing['path'] != str(self.path) or existing['repo'] != str(self.repo)):
             raise RuntimeError('Candidate ownership/path mismatch')
         if existing and existing.get('phase') != 'cleanup' and self.review_file and self.review_file.exists():
             reviews = json.loads(self.review_file.read_text())
             review = reviews.get(str(self.repo) + '|' + self.ref, {})
-            if review.get('state') in {'superseded', 'discarded'}:
+            # Each cycle reuses the branch name, so a release note on an older tip is our own history.
+            tip = git(self.repo, 'for-each-ref', '--format=%(objectname)', self.ref)
+            if review.get('state') in {'superseded', 'discarded'} and review.get('tip', tip) == tip:
                 raise RuntimeError('Retained candidate was released externally; inspect ownership before resuming')
         if existing and existing.get('phase') == 'cleanup':
             command([sys.executable, self.checker, 'check', '--repo', self.repo, '--commit', existing['commit']], timeout=120)
