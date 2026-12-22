@@ -102,9 +102,107 @@
     "The Torch Race",
     "The Last Folia"
    ],
-   "links": {},
-   "embeds": {},
-   "track_embeds": []
+   "links": {
+    "spotify": "https://open.spotify.com/album/14HU7Ul54wMV0dfIBW4b1C",
+    "apple": "https://music.apple.com/us/album/the-old-grounds-of-corenveld/6838504030",
+    "youtube_tracks": [
+     "OLAK5uy_nr_8xiMWhFVSFrbNjsB-72p_sw1nqal08",
+     [
+      "KAU6fWoL-TA",
+      "EzGqAjyyrjY",
+      "LkClsGRXddQ",
+      "5VuZnl6VcNs",
+      "jOQXUA5Nckc",
+      "pW9vc2Qlk7k",
+      "wWIz0P6e-AI",
+      "DtUTwEs6rrw",
+      "JaOikQrVykA",
+      "XrxoMq80tdg",
+      "OWWVgJ-D8TM",
+      "J2UBkkzaXTA",
+      "GnuHQFmYl_M",
+      "WqgJy_AJNvA"
+     ]
+    ],
+    "youtube": "https://music.youtube.com/playlist?list=OLAK5uy_nr_8xiMWhFVSFrbNjsB-72p_sw1nqal08"
+   },
+   "embeds": {
+    "spotify": "https://open.spotify.com/embed/album/14HU7Ul54wMV0dfIBW4b1C?theme=0",
+    "apple": "https://embed.music.apple.com/us/album/the-old-grounds-of-corenveld/6838504030",
+    "youtube": "https://www.youtube-nocookie.com/embed/KAU6fWoL-TA?autoplay=1&list=OLAK5uy_nr_8xiMWhFVSFrbNjsB-72p_sw1nqal08"
+   },
+   "track_embeds": [
+    {
+     "title": "The Old Grounds",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/KAU6fWoL-TA?autoplay=1&list=OLAK5uy_nr_8xiMWhFVSFrbNjsB-72p_sw1nqal08"
+    },
+    {
+     "title": "The Oud at the Well",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/EzGqAjyyrjY?autoplay=1&list=OLAK5uy_nr_8xiMWhFVSFrbNjsB-72p_sw1nqal08"
+    },
+    {
+     "title": "Tarantella of the Lantern-Bearers",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/LkClsGRXddQ?autoplay=1&list=OLAK5uy_nr_8xiMWhFVSFrbNjsB-72p_sw1nqal08"
+    },
+    {
+     "title": "The Bow-Makers' Romanesca",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/5VuZnl6VcNs?autoplay=1&list=OLAK5uy_nr_8xiMWhFVSFrbNjsB-72p_sw1nqal08"
+    },
+    {
+     "title": "Arcade of the Castanets",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/jOQXUA5Nckc?autoplay=1&list=OLAK5uy_nr_8xiMWhFVSFrbNjsB-72p_sw1nqal08"
+    },
+    {
+     "title": "Fandango of the Night Market",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/pW9vc2Qlk7k?autoplay=1&list=OLAK5uy_nr_8xiMWhFVSFrbNjsB-72p_sw1nqal08"
+    },
+    {
+     "title": "The Watch's Spagnoletta",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/wWIz0P6e-AI?autoplay=1&list=OLAK5uy_nr_8xiMWhFVSFrbNjsB-72p_sw1nqal08"
+    },
+    {
+     "title": "The Salt Road Romanesca",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/DtUTwEs6rrw?autoplay=1&list=OLAK5uy_nr_8xiMWhFVSFrbNjsB-72p_sw1nqal08"
+    },
+    {
+     "title": "Midnight at the Lantern Market",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/JaOikQrVykA?autoplay=1&list=OLAK5uy_nr_8xiMWhFVSFrbNjsB-72p_sw1nqal08"
+    },
+    {
+     "title": "The Clock at Midnight",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/XrxoMq80tdg?autoplay=1&list=OLAK5uy_nr_8xiMWhFVSFrbNjsB-72p_sw1nqal08"
+    },
+    {
+     "title": "The Smugglers' Stair",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/OWWVgJ-D8TM?autoplay=1&list=OLAK5uy_nr_8xiMWhFVSFrbNjsB-72p_sw1nqal08"
+    },
+    {
+     "title": "Corsairs in the Harbour Lanes",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/J2UBkkzaXTA?autoplay=1&list=OLAK5uy_nr_8xiMWhFVSFrbNjsB-72p_sw1nqal08"
+    },
+    {
+     "title": "The Torch Race",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/GnuHQFmYl_M?autoplay=1&list=OLAK5uy_nr_8xiMWhFVSFrbNjsB-72p_sw1nqal08"
+    },
+    {
+     "title": "The Last Folia",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/WqgJy_AJNvA?autoplay=1&list=OLAK5uy_nr_8xiMWhFVSFrbNjsB-72p_sw1nqal08"
+    }
+   ]
   },
   {
    "slug": "the-hollow-answered",
