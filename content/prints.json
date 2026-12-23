@@ -4997,6 +4997,43 @@
       "image": "/assets/prints/containers/maya-pyramid-box/3b460e6cad3a8a1b.webp"
     },
     {
+      "id": "containers/maze-ribbon-gift-box",
+      "title": "Maze Gift Box — Twist-and-Lift Puzzle Present with Ribbon and Bow, Two Colours, No Supports",
+      "summary": "A round puzzle gift box that looks like a wrapped present. The lid only comes off by twisting and lifting it through a hidden maze, by feel. 77 mm across, 52 x 64 mm gift space. Box and ribbons print on two plates, no AMS, no supports, no glue. Full assembly guide and solution included.",
+      "tags": [
+        "mazebox",
+        "puzzlebox",
+        "giftbox",
+        "maze",
+        "puzzle",
+        "present",
+        "gift",
+        "christmas",
+        "moneybox",
+        "giftcard",
+        "bow",
+        "multicolour",
+        "nosupports",
+        "noglue"
+      ],
+      "links": [
+        {
+          "platform": "cults3d",
+          "url": "https://cults3d.com/en/3d-model/game/maze-gift-box-twist-and-lift-puzzle-present-with-ribbon-and-bow-two-colours"
+        },
+        {
+          "platform": "printables",
+          "url": "https://www.printables.com/model/1973511-maze-gift-box-twist-and-lift-puzzle-present-with-r"
+        },
+        {
+          "platform": "makerworld",
+          "url": "https://makerworld.com/en/models/3896087"
+        }
+      ],
+      "collection": "toys/puzzles",
+      "image": "/assets/prints/containers/maze-ribbon-gift-box/c591610c5b18c1ae.webp"
+    },
+    {
       "id": "containers/mead-hall-box",
       "title": "Mead hall box — a Viking longhouse whose whole roof lifts off",
       "summary": "A 199 mm Viking longhouse whose whole shingled roof lifts off, leaving a 177 x 83 x 31 mm box with the hollow roof above it. Two prints in one wood-fill filament, no supports, no hardware, nothing to glue. Every plank, knot and shingle is cut and jittered from one seed, so it reads hand-built. The roof rests on a tongue, it does not latch, so it is a table box, not a travelling one.",
