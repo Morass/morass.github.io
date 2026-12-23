@@ -4384,6 +4384,10 @@
         {
           "platform": "printables",
           "url": "https://www.printables.com/model/1870812-crumpled-paper-box-magnetic-lid"
+        },
+        {
+          "platform": "snapmaker",
+          "url": "https://space.snapmaker.com/en/model/62817"
         }
       ],
       "collection": "containers/keepsake-boxes/geometric",
@@ -5747,6 +5751,10 @@
         {
           "platform": "makerworld",
           "url": "https://makerworld.com/en/models/3662980"
+        },
+        {
+          "platform": "snapmaker",
+          "url": "https://space.snapmaker.com/en/model/62818"
         }
       ],
       "collection": "containers/keepsake-boxes/fantasy",
@@ -6929,6 +6937,10 @@
         {
           "platform": "makerworld",
           "url": "https://makerworld.com/en/models/3420261"
+        },
+        {
+          "platform": "snapmaker",
+          "url": "https://space.snapmaker.com/en/model/62820"
         }
       ],
       "collection": "decorations/sculptures",
@@ -7614,6 +7626,10 @@
         {
           "platform": "makerworld",
           "url": "https://makerworld.com/en/models/3878558"
+        },
+        {
+          "platform": "snapmaker",
+          "url": "https://space.snapmaker.com/en/model/62815"
         }
       ],
       "collection": "decorations/seasonal",
