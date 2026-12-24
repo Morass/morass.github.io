@@ -4961,6 +4961,43 @@
       "image": "/assets/prints/containers/lego-box/6c77a8869ed6ad7b.webp"
     },
     {
+      "id": "containers/machinist-hex-chest",
+      "title": "Twin-Drawer Hex-Key Chest — Machinist-Style Tool Box with Allen Key Rack, Multicolour, No Supports",
+      "summary": "A 220 x 160 x 70 mm two-drawer tool chest in machinist cabinet style. The top drawer holds a lift-out rack for 9 metric hex keys and 10 bits, the bottom drawer is open storage. Drawers click shut. No supports, no glue, no screws.",
+      "tags": [
+        "hexkey",
+        "allenkey",
+        "toolbox",
+        "toolchest",
+        "toolstorage",
+        "drawer",
+        "organizer",
+        "workshop",
+        "machinist",
+        "bitholder",
+        "storage",
+        "multicolour",
+        "nosupports",
+        "noglue"
+      ],
+      "links": [
+        {
+          "platform": "cults3d",
+          "url": "https://cults3d.com/en/3d-model/home/twin-drawer-hex-key-chest-machinist-style-tool-box-with-allen-key-rack-multic"
+        },
+        {
+          "platform": "printables",
+          "url": "https://www.printables.com/model/1975589-twin-drawer-hex-key-chest-machinist-style-tool-box"
+        },
+        {
+          "platform": "makerworld",
+          "url": "https://makerworld.com/en/models/3904793"
+        }
+      ],
+      "collection": "containers/organizers/tools-parts",
+      "image": "/assets/prints/containers/machinist-hex-chest/353a02b5d676a6c9.webp"
+    },
+    {
       "id": "containers/maya-pyramid-box",
       "title": "Maya Pyramid Box — El Castillo that opens, magnets sealed inside",
       "summary": "A 150 mm El Castillo pyramid box. The top lifts off as a lid, held by 8 sealed-in magnets.",
@@ -5032,6 +5069,10 @@
         {
           "platform": "makerworld",
           "url": "https://makerworld.com/en/models/3896087"
+        },
+        {
+          "platform": "snapmaker",
+          "url": "https://space.snapmaker.com/en/model/63673"
         }
       ],
       "collection": "toys/puzzles",
