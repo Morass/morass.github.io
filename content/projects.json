@@ -1,6 +1,22 @@
 {
   "games": [
     {
+      "title": "Threnvast",
+      "path": "/threnvast/",
+      "wiki": "threnvast",
+      "image": "/threnvast/assets/capsule.png",
+      "label": "Action RPG · Steam",
+      "summary": "Land at a frontier port on a fog-bound coast, follow 499 quests across 20 zones and draft the spells that make your hero."
+    },
+    {
+      "title": "Velstraven",
+      "path": "/velstraven/",
+      "wiki": "velstraven",
+      "image": "/velstraven/assets/capsule.png",
+      "label": "Puzzle adventure · Steam",
+      "summary": "Combine three orbs into 35 spells and solve your way out of a sealed mage university."
+    },
+    {
       "title": "The Art of Wipe",
       "path": "/the-art-of-wipe/",
       "wiki": "the-art-of-wipe",
@@ -239,6 +255,13 @@
       "image": "/pocket-moons/assets/capsule.png",
       "label": "Android · Google Play",
       "summary": "Fling a moon slowly past a planet until it starts to circle. 90 handcrafted orbit puzzles."
+    },
+    {
+      "title": "Oath of the Hollow Beasts",
+      "path": "/oath-of-the-hollow-beasts/",
+      "image": "/oath-of-the-hollow-beasts/assets/capsule.png",
+      "label": "Android · Google Play",
+      "summary": "Deck-building roguelite: draft spells, break wards, defeat the Oathless King."
     }
   ],
   "channels": [
