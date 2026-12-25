@@ -74,8 +74,12 @@
     "The Victor's Galliard",
     "The Eighth at the Fjord Gate"
    ],
-   "links": {},
-   "embeds": {},
+   "links": {
+    "spotify": "https://open.spotify.com/album/39FTOVrReTRErR6tj3XKzj"
+   },
+   "embeds": {
+    "spotify": "https://open.spotify.com/embed/album/39FTOVrReTRErR6tj3XKzj?theme=0"
+   },
    "track_embeds": []
   },
   {
