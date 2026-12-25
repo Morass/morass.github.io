@@ -5,7 +5,7 @@
       "path": "/threnvast/",
       "wiki": "threnvast",
       "image": "/threnvast/assets/capsule.png",
-      "label": "Action RPG · Steam",
+      "label": "Action RPG · Steam & itch.io",
       "summary": "Land at a frontier port on a fog-bound coast, follow 499 quests across 20 zones and draft the spells that make your hero."
     },
     {
@@ -13,7 +13,7 @@
       "path": "/velstraven/",
       "wiki": "velstraven",
       "image": "/velstraven/assets/capsule.png",
-      "label": "Puzzle adventure · Steam",
+      "label": "Puzzle adventure · Steam & itch.io",
       "summary": "Combine three orbs into 35 spells and solve your way out of a sealed mage university."
     },
     {
@@ -197,7 +197,7 @@
       "title": "Scripts of Power",
       "path": "/scripts-of-power/",
       "image": "/scripts-of-power/assets/capsule.png",
-      "label": "Android · Google Play",
+      "label": "Android & iOS · Google Play & App Store",
       "summary": "Write the script, then watch your fantasy hero carry it out. Four heroes, 200 deterministic rooms."
     },
     {
