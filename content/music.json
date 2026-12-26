@@ -75,12 +75,94 @@
     "The Eighth at the Fjord Gate"
    ],
    "links": {
-    "spotify": "https://open.spotify.com/album/39FTOVrReTRErR6tj3XKzj"
+    "spotify": "https://open.spotify.com/album/39FTOVrReTRErR6tj3XKzj",
+    "apple": "https://music.apple.com/us/album/the-seven-masters/6842772555",
+    "youtube_tracks": [
+     "OLAK5uy_mOqLOPDdXMHraW-Wom7-kOK3XrwQvioqY",
+     [
+      "juNpYzjgvVI",
+      "K4FIvPNehj4",
+      "Fo3j3o9b2sk",
+      "y9uITQkRtF4",
+      "m3zNFyyzYXE",
+      "IJTJUNYXP0U",
+      "rjhrAly7umo",
+      "uVNj-fNnq9U",
+      "dEXNaZcCn_4",
+      "y-RYJYIYWGk",
+      "lrMaZZw44JM",
+      "Dk9wPUs25UQ"
+     ]
+    ],
+    "youtube": "https://music.youtube.com/playlist?list=OLAK5uy_mOqLOPDdXMHraW-Wom7-kOK3XrwQvioqY"
    },
    "embeds": {
-    "spotify": "https://open.spotify.com/embed/album/39FTOVrReTRErR6tj3XKzj?theme=0"
+    "spotify": "https://open.spotify.com/embed/album/39FTOVrReTRErR6tj3XKzj?theme=0",
+    "apple": "https://embed.music.apple.com/us/album/the-seven-masters/6842772555",
+    "youtube": "https://www.youtube-nocookie.com/embed/juNpYzjgvVI?autoplay=1&list=OLAK5uy_mOqLOPDdXMHraW-Wom7-kOK3XrwQvioqY"
    },
-   "track_embeds": []
+   "track_embeds": [
+    {
+     "title": "The Gauntlet at the Fjord Gate",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/juNpYzjgvVI?autoplay=1&list=OLAK5uy_mOqLOPDdXMHraW-Wom7-kOK3XrwQvioqY"
+    },
+    {
+     "title": "The Organ-Master of Skeld Hall",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/K4FIvPNehj4?autoplay=1&list=OLAK5uy_mOqLOPDdXMHraW-Wom7-kOK3XrwQvioqY"
+    },
+    {
+     "title": "The Bow-Witch of the Ice Stair",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/Fo3j3o9b2sk?autoplay=1&list=OLAK5uy_mOqLOPDdXMHraW-Wom7-kOK3XrwQvioqY"
+    },
+    {
+     "title": "The Drum-Lord's Ordeal",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/y9uITQkRtF4?autoplay=1&list=OLAK5uy_mOqLOPDdXMHraW-Wom7-kOK3XrwQvioqY"
+    },
+    {
+     "title": "The Choirmaster Below the Cliffs",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/m3zNFyyzYXE?autoplay=1&list=OLAK5uy_mOqLOPDdXMHraW-Wom7-kOK3XrwQvioqY"
+    },
+    {
+     "title": "The Ferry-Warden's Shout",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/IJTJUNYXP0U?autoplay=1&list=OLAK5uy_mOqLOPDdXMHraW-Wom7-kOK3XrwQvioqY"
+    },
+    {
+     "title": "The Canon-Keeper of the Snow Shrine",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/rjhrAly7umo?autoplay=1&list=OLAK5uy_mOqLOPDdXMHraW-Wom7-kOK3XrwQvioqY"
+    },
+    {
+     "title": "The Lament-Master Who Would Not Slow",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/uVNj-fNnq9U?autoplay=1&list=OLAK5uy_mOqLOPDdXMHraW-Wom7-kOK3XrwQvioqY"
+    },
+    {
+     "title": "The Feast of the Seven",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/dEXNaZcCn_4?autoplay=1&list=OLAK5uy_mOqLOPDdXMHraW-Wom7-kOK3XrwQvioqY"
+    },
+    {
+     "title": "The Duel of Mirrors",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/y-RYJYIYWGk?autoplay=1&list=OLAK5uy_mOqLOPDdXMHraW-Wom7-kOK3XrwQvioqY"
+    },
+    {
+     "title": "The Victor's Galliard",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/lrMaZZw44JM?autoplay=1&list=OLAK5uy_mOqLOPDdXMHraW-Wom7-kOK3XrwQvioqY"
+    },
+    {
+     "title": "The Eighth at the Fjord Gate",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/Dk9wPUs25UQ?autoplay=1&list=OLAK5uy_mOqLOPDdXMHraW-Wom7-kOK3XrwQvioqY"
+    }
+   ]
   },
   {
    "slug": "the-old-grounds-of-corenveld",
