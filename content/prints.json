@@ -10677,6 +10677,43 @@
       "image": "/assets/prints/desk/hedgehog-pen-holder/91873becfa0db709.webp"
     },
     {
+      "id": "desk/hex-comb-cart-quiver",
+      "title": "Hex-Comb Pen Holder for Rolling Carts — Clip-On Honeycomb Marker Caddy, Two Colours, No Supports",
+      "summary": "A honeycomb pen and marker holder that hangs on the rail of a rolling utility cart. Five hex cells hold 15 pens or 5 fat markers, with a front pocket for an eraser. Two hooks slide in and click. No supports, no glue, no screws.",
+      "tags": [
+        "penholder",
+        "pencilholder",
+        "markerholder",
+        "honeycomb",
+        "hexagon",
+        "rollingcart",
+        "utilitycart",
+        "cartorganizer",
+        "clipon",
+        "organizer",
+        "workshop",
+        "multicolour",
+        "nosupports",
+        "parametric"
+      ],
+      "links": [
+        {
+          "platform": "cults3d",
+          "url": "https://cults3d.com/en/3d-model/home/hex-comb-pen-holder-for-rolling-carts-clip-on-honeycomb-marker-caddy-two-colo"
+        },
+        {
+          "platform": "printables",
+          "url": "https://www.printables.com/model/1978080-hex-comb-pen-holder-for-rolling-carts-clip-on-hone"
+        },
+        {
+          "platform": "makerworld",
+          "url": "https://makerworld.com/en/models/3916741"
+        }
+      ],
+      "collection": "desk/organizers/pen-holders",
+      "image": "/assets/prints/desk/hex-comb-cart-quiver/55a5fb8164e80d49.webp"
+    },
+    {
       "id": "desk/ink-cartridge-case",
       "title": "Ink Cartridge Rack with Dragon Scales (10 Bays, Two-Colour)",
       "summary": "An open-top rack for ten inkjet cartridges. Each front window shows the cartridge's colour, and a dragon-scale relief covers the other walls.",
