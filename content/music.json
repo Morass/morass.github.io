@@ -1,6 +1,33 @@
 {
  "albums": [
   {
+   "slug": "the-marsh-war",
+   "artist": "Skralvoss",
+   "album": "The Marsh War",
+   "release_date": "2027-01-15",
+   "summary": "Thirteen battle pieces from a war in the Southern Marshes, from the census column riding in along the causeways to the last stand under the stone roof and the slow way out.",
+   "cover": "/assets/music/the-marsh-war.webp",
+   "hyperfollow": "https://distrokid.com/hyperfollow/skralvoss/the-marsh-war",
+   "tracks": [
+    "The Census Rides from Sornveld",
+    "Pole and Reed",
+    "Lendravel",
+    "Ambush at Tornkend",
+    "The Post-Cloud",
+    "The Veshrenn Count the Dead",
+    "The Lashed Row Burns",
+    "Knot-Leech",
+    "Dark Ground",
+    "Peat-Sextons",
+    "The Drowned Bell of Threlkonaen",
+    "The Stone Roof",
+    "The Slow Passage"
+   ],
+   "links": {},
+   "embeds": {},
+   "track_embeds": []
+  },
+  {
    "slug": "the-last-lighthouse",
    "artist": "Orenvalt Archive",
    "album": "The Last Lighthouse",
