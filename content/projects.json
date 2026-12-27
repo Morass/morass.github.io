@@ -262,6 +262,13 @@
       "image": "/oath-of-the-hollow-beasts/assets/capsule.png",
       "label": "Android · Google Play",
       "summary": "Deck-building roguelite: draft spells, break wards, defeat the Oathless King."
+    },
+    {
+      "title": "Gloam Vault",
+      "path": "/gloam-vault/",
+      "image": "/gloam-vault/assets/icon.png",
+      "label": "Android · Google Play",
+      "summary": "Explore 54 connected dungeon floors across six regions with three heroes in a dark fantasy action RPG."
     }
   ],
   "channels": [
