@@ -299,6 +299,13 @@
       "summary": "Small facts, big stories – from every corner of the map. Narrated explainers, every fact checked against two sources.",
       "label": "Facts & stories",
       "icon": "/assets/ui/channel-margin-notes-atlas.svg"
+    },
+    {
+      "title": "Half-Minute Myths",
+      "url": "https://www.youtube.com/@halfminutemyths",
+      "summary": "Fantasy in half a minute. Very short films from old and invented legends.",
+      "label": "Short fantasy films",
+      "icon": "/assets/ui/channel-half-minute-myths.svg"
     }
   ],
   "profiles": [
