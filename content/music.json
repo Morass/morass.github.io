@@ -1,6 +1,33 @@
 {
  "albums": [
   {
+   "slug": "the-silk-road-caravan",
+   "artist": "Corenveld Music Hall",
+   "album": "The Silk Road Caravan",
+   "release_date": "2027-01-22",
+   "summary": "Thirteen pieces for a caravan on the Iron Span, from the east gate before light across the four arches to salt wind on the Iron Coast.",
+   "cover": "/assets/music/the-silk-road-caravan.webp",
+   "hyperfollow": "https://distrokid.com/hyperfollow/corenveldmusichall/the-silk-road-caravan",
+   "tracks": [
+    "East Gate Before Light",
+    "Mile-Irons in the Heather",
+    "The Post-Rider Passes",
+    "Toll at Harrow Post",
+    "Silk Under Canvas",
+    "The Keeper's Empty Tower",
+    "Riders off the Spur",
+    "Four Arches, Two Crowns",
+    "The Price of the Fourth Arch",
+    "Holdarn Boundary Stones",
+    "Barrels Under Red Wax",
+    "The Span Freezes",
+    "Salt on the Iron Wind"
+   ],
+   "links": {},
+   "embeds": {},
+   "track_embeds": []
+  },
+  {
    "slug": "the-marsh-war",
    "artist": "Skralvoss",
    "album": "The Marsh War",
