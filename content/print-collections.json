@@ -204,7 +204,8 @@
       "decorations/wiz-magnet"
     ],
     "decorations/planters": [
-      "decorations/cyclo-planter"
+      "decorations/cyclo-planter",
+      "decorations/gingerbread-planter"
     ],
     "decorations/sculptures": [
       "decorations/monk-pangolin",

@@ -7233,6 +7233,43 @@
       "image": "/assets/prints/decorations/gargoyle-hook/680fff351efc455c.webp"
     },
     {
+      "id": "decorations/gingerbread-planter",
+      "title": "Gingerbread House Self-Watering Planter — Fill Through the Chimney, Floating Smoke Water Gauge, No Supports",
+      "summary": "A gingerbread house planter that waters your plant for you. Pour water down the brick chimney and a white puff of smoke floats up to show when the tank is full. Holds about 240 ml of water and 250 ml of soil. Four colours, no supports, no hardware.",
+      "tags": [
+        "christmas",
+        "gingerbread",
+        "gingerbreadhouse",
+        "planter",
+        "selfwatering",
+        "flowerpot",
+        "herbplanter",
+        "winter",
+        "holiday",
+        "homedecor",
+        "plantpot",
+        "multicolour",
+        "nosupports",
+        "gift"
+      ],
+      "links": [
+        {
+          "platform": "cults3d",
+          "url": "https://cults3d.com/en/3d-model/home/gingerbread-house-self-watering-planter-fill-through-the-chimney-floating-smo"
+        },
+        {
+          "platform": "printables",
+          "url": "https://www.printables.com/model/1984354-gingerbread-house-self-watering-planter-fill-throu"
+        },
+        {
+          "platform": "makerworld",
+          "url": "https://makerworld.com/en/models/3946635-gingerbread-house-self-watering-planter"
+        }
+      ],
+      "collection": "decorations/planters",
+      "image": "/assets/prints/decorations/gingerbread-planter/5ed7531517bcdc45.webp"
+    },
+    {
       "id": "decorations/giraffe-earring",
       "title": "Giraffe Earring — 2-Color AMS, Print-in-One, Both Facings",
       "summary": "Full-body giraffe drop earring, 44 mm, sculpted with a flat back and a ring lug above the ossicones. Two coordinate-locked color solids in one STL: split to parts, assign cream and brown, print flat with no supports. Ships left-facing and right-facing so a pair can look the same way or at each other.",
@@ -10708,6 +10745,10 @@
         {
           "platform": "makerworld",
           "url": "https://makerworld.com/en/models/3916741"
+        },
+        {
+          "platform": "snapmaker",
+          "url": "https://space.snapmaker.com/en/model/64669"
         }
       ],
       "collection": "desk/organizers/pen-holders",
