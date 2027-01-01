@@ -53,6 +53,21 @@ class Reliability(unittest.TestCase):
         self.assertTrue(run)
         self.assertIn('extension', reason)
 
+    def test_arcade_lists_only_catalogue_games_the_page_does_not_link(self):
+        play = 'https://play.google.com/store/apps/details?id='
+        live = {t: {'google_play': (play + p, 'id=' + p)} for t, p in
+                [('Ward', 'games.morass.ward'), ('Wardfall', 'games.morass.wardfall'), ('Tool', 'cz.morass.tool')]}
+        page = f'<div class="store-grid"><a href="{play}games.morass.wardfall&amp;referrer=x">'
+        with tempfile.TemporaryDirectory() as d:
+            catalog = Path(d) / 'morassgames-site/catalog'
+            catalog.mkdir(parents=True)
+            (catalog / 'games.json').write_text('[{"title":"Ward","slug":"ward"},{"title":"Wardfall","slug":"wardfall"}]')
+            with patch.object(rw, 'fetch', return_value=(200, page)):
+                items = rw.arcade_items(live, Path(d))
+            self.assertEqual([i['title'] for i in items], ['Ward'])
+            with patch.object(rw, 'fetch', return_value=(200, 'maintenance')), self.assertRaises(ValueError):
+                rw.arcade_items(live, Path(d))
+
     def test_existing_steam_page_gets_mobile_merge(self):
         pages = {'game': 'https://store.steampowered.com/app/123/'}
         items = rw.mobile_items(pages, {'mobile': []}, {'Game': {'google_play': ('https://play.google.com/store/apps/details?id=game', 'id=game')}})

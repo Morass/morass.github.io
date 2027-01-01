@@ -132,6 +132,11 @@ integrity note. Never hide or discard another agent's work. For each due item:
   Steam card/CTA and art, then add the confirmed mobile links and mobile card to that same
   route. Never replace a page just because one platform card is missing. Existing store
   links are preserved unless their withdrawal is independently confirmed.
+- **arcade / list**: the game is live in a store but https://morassgames.com/mobile/ does not
+  link it yet. Work in an own worktree of `~/programs/morassgames-site` and follow its
+  `docs/mobile-section.md`: `tools/sync_stores.py --write` adds the ids, then build, commit, push
+  and deploy. One run covers every open `arcade` item. Wiki links appear by themselves. Record it with
+  `--commit <morassgames-site sha>`; no `--path`. Removals there are by hand, on the evidence rule below.
 - **extension / release**: set that tool's `url` in `content/projects.json` to the store URL.
 - **steam or mobile / remove**: only items carrying the watcher’s product-specific
   `evidence` are eligible. Recheck that evidence immediately before editing; never infer

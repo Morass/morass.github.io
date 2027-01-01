@@ -30,6 +30,7 @@ PROGRAMS = Path(os.environ.get('PAGES_SYNC_PROGRAMS', ROOT.parent))
 DISTRIBUTION = PROGRAMS / 'claude_server/data/distribution.json'
 STATE = Path.home() / '.local/state/pages-sync/state.json'
 STEAM_DEVELOPER = 'Morass'
+ARCADE_MOBILE = 'https://morassgames.com/mobile/'
 ITCH_PROFILE = 'https://morassgames.itch.io/'
 RETRY_DAYS = 1
 ERROR_DAYS = 1
@@ -265,6 +266,24 @@ def mobile_items(pages, projects, live):
     return items
 
 
+def arcade_items(live, programs=PROGRAMS):
+    """Live mobile games of the morassgames.com catalogue that its public mobile section does not link yet."""
+    games = {norm(g['title']): g['slug'] for g in
+             json.loads((programs / 'morassgames-site/catalog/games.json').read_text())}
+    text = html.unescape(fetch(ARCADE_MOBILE)[1])
+    if 'store-grid' not in text:
+        raise ValueError('arcade: mobile section not readable')
+    return [{'kind': 'arcade', 'action': 'list', 'title': title, 'page': None,
+             'store': {ch: u for ch, (u, _) in chans.items()}}
+            for title, chans in live.items()
+            if norm(title) in games and any(not linked(n, text) for _, n in chans.values())]
+
+
+def linked(needle, text):
+    """Whole id only: games.morass.ward must not pass on games.morass.wardfall."""
+    return re.search(re.escape(needle) + r'(?![\w.])', text) is not None
+
+
 def store_refs(page, programs=PROGRAMS):
     """Store configs naming this hub page (an App Store support URL must keep loading)."""
     needle = f'morass.github.io/{page}/'
@@ -423,6 +442,7 @@ def scan():
     itch = run('itch', itch_released)
     items += steam_items(pages, projects, released) if released is not None else []
     items += mobile_items(pages, projects, live) if live is not None else []
+    items += (run('arcade', lambda: arcade_items(live)) or []) if live is not None else []
     for item in itch_items(pages, projects, itch) if itch is not None else []:
         # Asset packs never become game cards; an unreadable page is an error, not a new game.
         if item['action'] != 'create' or run('itch', lambda: itch_is_asset_pack(item['store'])) is False:
@@ -511,6 +531,19 @@ def atomic_json(path, data):
     temp.replace(path)
 
 
+def arcade_evidence(item, commit, programs=PROGRAMS):
+    if not commit or not re.fullmatch(r'[0-9a-f]{40}', commit):
+        raise ValueError('verified requires the full remote-default SHA in morassgames-site')
+    site = str(programs / 'morassgames-site')
+    subprocess.run(['git', '-C', site, 'fetch', '-q', 'origin'], check=True, timeout=60)
+    subprocess.run(['git', '-C', site, 'merge-base', '--is-ancestor', commit, 'origin/main'], check=True, timeout=15)
+    text = html.unescape(fetch(ARCADE_MOBILE)[1])
+    ids = [re.search(r'id=[\w.]+|id\d+', url).group() for url in item['store'].values()]
+    if any(not linked(i, text) for i in ids):
+        raise ValueError('live mobile section lacks an offered store link')
+    return {'commit': commit, 'url': ARCADE_MOBILE}
+
+
 def record(state, ident, outcome, reason, commit=None, path=None):
     with locked(state):
         data = read_state(state)
@@ -518,7 +551,9 @@ def record(state, ident, outcome, reason, commit=None, path=None):
         if entry is None or outcome not in ('blocked', 'verified') or not reason.strip():
             raise ValueError('known item, blocked/verified disposition and evidence required')
         evidence = {'reason': reason}
-        if outcome == 'verified':
+        if outcome == 'verified' and entry['item']['kind'] == 'arcade':
+            evidence.update(arcade_evidence(entry['item'], commit))
+        elif outcome == 'verified':
             if not commit or not re.fullmatch(r'[0-9a-f]{40}', commit) or not path:
                 raise ValueError('verified requires full remote-default SHA and public relative page path')
             relative = Path(path)
