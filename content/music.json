@@ -102,9 +102,94 @@
     "The Dealer's Daughter Dances",
     "Saddling Before First Light"
    ],
-   "links": {},
-   "embeds": {},
-   "track_embeds": []
+   "links": {
+    "spotify": "https://open.spotify.com/album/7fin7lfVDO9sOyJPOcsNF0",
+    "amazon": "https://www.amazon.com/gp/product/B0HVKHXPRZ",
+    "youtube_tracks": [
+     "OLAK5uy_kaMDYCP38EC-Zy5eaAmcRpHESG28Uy4m8",
+     [
+      "DE6z1PvoPxQ",
+      "KYlNa-jesoY",
+      "2j2axDpR3yM",
+      "PTKLkEb-m8Y",
+      "cVHsW_ossNw",
+      "-hjB9B5VukI",
+      "vWOzKazRCdc",
+      "wiNFW3x9kz0",
+      "MrU5cUSHMT4",
+      "6AEjXX-AVjk",
+      "JL0fu-T1IUs",
+      "ZCutDV1Rp-E"
+     ]
+    ],
+    "youtube": "https://music.youtube.com/playlist?list=OLAK5uy_kaMDYCP38EC-Zy5eaAmcRpHESG28Uy4m8"
+   },
+   "embeds": {
+    "spotify": "https://open.spotify.com/embed/album/7fin7lfVDO9sOyJPOcsNF0?theme=0",
+    "youtube": "https://www.youtube-nocookie.com/embed/DE6z1PvoPxQ?autoplay=1&list=OLAK5uy_kaMDYCP38EC-Zy5eaAmcRpHESG28Uy4m8"
+   },
+   "track_embeds": [
+    {
+     "title": "Lanterns at the Sixth Station",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/DE6z1PvoPxQ?autoplay=1&list=OLAK5uy_kaMDYCP38EC-Zy5eaAmcRpHESG28Uy4m8"
+    },
+    {
+     "title": "The Salt-Weigher's Cane",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/KYlNa-jesoY?autoplay=1&list=OLAK5uy_kaMDYCP38EC-Zy5eaAmcRpHESG28Uy4m8"
+    },
+    {
+     "title": "Reng of the Blue-Tile Court",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/2j2axDpR3yM?autoplay=1&list=OLAK5uy_kaMDYCP38EC-Zy5eaAmcRpHESG28Uy4m8"
+    },
+    {
+     "title": "The Limping Peddler",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/PTKLkEb-m8Y?autoplay=1&list=OLAK5uy_kaMDYCP38EC-Zy5eaAmcRpHESG28Uy4m8"
+    },
+    {
+     "title": "Stamp the Dust Out",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/cVHsW_ossNw?autoplay=1&list=OLAK5uy_kaMDYCP38EC-Zy5eaAmcRpHESG28Uy4m8"
+    },
+    {
+     "title": "What the Dancer Owes",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/-hjB9B5VukI?autoplay=1&list=OLAK5uy_kaMDYCP38EC-Zy5eaAmcRpHESG28Uy4m8"
+    },
+    {
+     "title": "Longa of the Brass Weigher",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/vWOzKazRCdc?autoplay=1&list=OLAK5uy_kaMDYCP38EC-Zy5eaAmcRpHESG28Uy4m8"
+    },
+    {
+     "title": "Scramble up the Alkali Ridge",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/wiNFW3x9kz0?autoplay=1&list=OLAK5uy_kaMDYCP38EC-Zy5eaAmcRpHESG28Uy4m8"
+    },
+    {
+     "title": "Seven Strings for a Camel Debt",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/MrU5cUSHMT4?autoplay=1&list=OLAK5uy_kaMDYCP38EC-Zy5eaAmcRpHESG28Uy4m8"
+    },
+    {
+     "title": "Claps for the Copper Kettle",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/6AEjXX-AVjk?autoplay=1&list=OLAK5uy_kaMDYCP38EC-Zy5eaAmcRpHESG28Uy4m8"
+    },
+    {
+     "title": "The Dealer's Daughter Dances",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/JL0fu-T1IUs?autoplay=1&list=OLAK5uy_kaMDYCP38EC-Zy5eaAmcRpHESG28Uy4m8"
+    },
+    {
+     "title": "Saddling Before First Light",
+     "store": "youtube",
+     "embed": "https://www.youtube-nocookie.com/embed/ZCutDV1Rp-E?autoplay=1&list=OLAK5uy_kaMDYCP38EC-Zy5eaAmcRpHESG28Uy4m8"
+    }
+   ]
   },
   {
    "slug": "the-seven-masters",
