@@ -11755,6 +11755,39 @@
       "image": "/assets/prints/home/chair-bag-hook/ed262bb8692ed384.webp"
     },
     {
+      "id": "home/escher-planter",
+      "title": "Escher Tumbling-Block Optical-Illusion Self-Draining Planter — 4-Colour Hexagonal Pot",
+      "summary": "One-piece 4-colour hexagonal succulent planter wrapped in real 3D faceted Escher Tumbling-Block cubes with an integrated leak-proof bottom reservoir, 12 vaulted drain slots, 5 diamond vents, and a bottom-watering spout. Zero supports.",
+      "tags": [
+        "planter",
+        "succulentplanter",
+        "flowerpot",
+        "selfdraining",
+        "opticalillusion",
+        "escher",
+        "tumblingblock",
+        "geometric",
+        "hexagon",
+        "multicolour",
+        "ams",
+        "homedecor",
+        "nosupports",
+        "parametric"
+      ],
+      "links": [
+        {
+          "platform": "cults3d",
+          "url": "https://cults3d.com/en/3d-model/home/escher-tumbling-block-optical-illusion-self-draining-planter-4-colour-hexagona"
+        },
+        {
+          "platform": "printables",
+          "url": "https://www.printables.com/model/1994412-escher-tumbling-block-optical-illusion-self-draini"
+        }
+      ],
+      "collection": "decorations/planters",
+      "image": "/assets/prints/home/escher-planter/590cce8a77c0b261.webp"
+    },
+    {
       "id": "home/lazy-tongs-dragon",
       "title": "Lazy-Tongs Snapping Dragon — extending scissor grabber",
       "summary": "A lazy-tongs scissor reacher themed as a dragon: squeeze the tail and the neck telescopes out while the head snaps shut — one motion, one moving mechanism.",
