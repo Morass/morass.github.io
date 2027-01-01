@@ -11782,6 +11782,10 @@
         {
           "platform": "printables",
           "url": "https://www.printables.com/model/1994412-escher-tumbling-block-optical-illusion-self-draini"
+        },
+        {
+          "platform": "makerworld",
+          "url": "https://makerworld.com/en/models/3996861-escher-tumbling-block-self-draining-planter"
         }
       ],
       "collection": "decorations/planters",
